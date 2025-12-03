@@ -1,0 +1,12 @@
+version: v1
+kind: agentPolicies
+spec:
+  port : 8080
+  agents:
+  - name: cbdc-agent
+    allowedDomains:
+    - google.com
+    - docs.lakera.ai
+  - name: fomc-agent
+    allowedDomains:
+    - www.federalreserve.gov
